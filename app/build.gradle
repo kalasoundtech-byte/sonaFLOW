@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.aginting.sonaflow'
+    compileSdk 34
+    defaultConfig { applicationId 'com.aginting.sonaflow'; minSdk 29; targetSdk 34; versionCode 1; versionName '1.0' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation 'com.github.naman14:TAndroidLame:1.1' }
